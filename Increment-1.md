@@ -1,5 +1,108 @@
-# FMS - Increment 1
+# CS5551_Team_4_Project
+
+## Project Name: Factory Maintenance System (FMS).
+
+## Team Number: 4
+
+## Members :
+
+**Name & Class ID :** MURALI KRISHNA SAI CHUKKA & 09
+
+**Name & Class ID :** RUPESH SAI RAM DODDALA & 10
+
+**Name & Class ID :** KAVIN KUMAR ARUMUGAM & 63
+
+**Name & Class ID :** RAHUL REDDY YERVA & 59
+
+**Name & Class ID :** TEJASWI AYYADAPU & 03
 
 
+---
 
+** Domain:** MES (Manufacturing Execution System).
+---
+
+## Modules Delivered:
+
+1. Login.
+
+2. User. 
+
+3. User Group. 
+
+4. Reasons. 
+
+5. Area. 
+
+6. Line. 
+
+7. Machine. 
+
+8. Machine Group.
+
+## Screenshots :
+
+**1. Login Module:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.Login.PNG "")
+
+**2. User Module:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/3.UserList.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/5.NewUser.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/4.UserUpdate.PNG "")
+
+**3. User Group Module:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/6.UserGroupList.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/7.NewUserGroup.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/8.UpdateUserGroup.PNG "")
+
+**4. Reasons Module:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/23.ReasonList.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/24.NewReason.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/25.UpdateReason.PNG "")
+
+**5. Area Module:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/17.AreaList.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/18.NewArea.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/19.UpdateArea.PNG "")
+
+**6. Line Module:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/20.LineList.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/21.NewLine.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/22.LineUpdate.PNG "")
+
+**7. Machine Module:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/9.MachineList.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/10.NewMachine.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/11.UpdateMachine.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/12.MachineQR.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/13.MachineQRPrint.PNG "")
+
+**8. Machine Group Module:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/14.MachineGroupList.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/15.MachineGroupNew.PNG "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/16.MachineGroupUpdate.PNG "")
 

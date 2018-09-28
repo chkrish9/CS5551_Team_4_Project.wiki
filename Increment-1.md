@@ -19,7 +19,7 @@
 
 ---
 
-** Domain:** MES (Manufacturing Execution System).
+**Domain:** MES (Manufacturing Execution System).
 ---
 
 ## Modules Delivered:
@@ -106,3 +106,62 @@
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/16.MachineGroupUpdate.PNG "")
 
+## Zenhub :
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.M_1-Zenhub.PNG "")
+
+## Brundown chart : 
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.M_1-Brundown-chart.png "")
+
+## Contribution :
+
+### 1. Murali krishna sai Chukka
+
+**Modules Worked:**
+
+1. Initial web set up. (Zenhub Issue No: #1)
+
+2. Machine. (Zenhub Issue No: #5)
+
+3. Machine Group. (Zenhub Issue No: #9)
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.M_1-Murali.PNG "")
+
+### 2. Kavin Kumar Arumugam
+
+**Modules Worked:**
+
+1. User Group. (Zenhub Issue No: #3)
+
+2. Area. (Zenhub Issue No: #7) 
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/3.M_1-Kavin.PNG "")
+
+### 3. Rupesh Sai Ram Doddala
+
+**Modules Worked:**
+
+1. User. (Zenhub Issue No: #2)
+
+2. Line. (Zenhub Issue No: #8) 
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/2.M_1-Rupesh.PNG "")
+
+### 4. Rahul Reddy Yerva
+
+**Modules Worked:**
+
+1. Login. (Zenhub Issue No: #4)
+
+2. Reasons. (Zenhub Issue No: #6) 
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/4.M_1-Rahul.PNG "")
+
+### 5. Tejaswi Ayyadapu
+
+**Modules Worked:**
+
+1. Initial set up for mobile. (Zenhub Issue No: #22)
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/5.M_1-Tejaswi.PNG "")

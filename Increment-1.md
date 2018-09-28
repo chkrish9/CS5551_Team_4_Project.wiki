@@ -22,6 +22,12 @@
 **Domain:** MES (Manufacturing Execution System).
 ---
 
+## Technologies used:
+
+1. MEAN Stack.
+
+2. Ionic.
+
 ## Modules Delivered:
 
 1. Login.
@@ -165,3 +171,13 @@
 1. Initial set up for mobile. (Zenhub Issue No: #22)
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/5.M_1-Tejaswi.PNG "")
+
+### References:
+
+https://www.npmjs.com/package/ngx-qrcode2
+
+https://getbootstrap.com/docs/3.3/components/
+
+https://angular.io/docs
+
+https://www.youtube.com/watch?v=DQ9pZ2NKXRo&index=2&list=PLillGF-RfqbZMNtaOXJQiDebNXjVapWPZ

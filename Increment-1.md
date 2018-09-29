@@ -162,7 +162,7 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.M_1-Zenhub.PNG "")
 
-## Brundown chart : 
+## Burndown chart : 
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.M_1-Brundown-chart.png "")
 
@@ -210,7 +210,7 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/4.M_1-Rahul.PNG "")
 
-### 5. Tejaswi Ayyadapu
+### 5. Tejaswi Ayyadapu (Started from 09/26/18)
 
 **Modules Worked:**
 

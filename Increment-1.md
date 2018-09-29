@@ -58,6 +58,12 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 
 **2. User Module:**
 
+**Class diagram:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/UserModel.JPG "")
+
+**Screenshots:**
+
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/3.UserList.PNG "")
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/5.NewUser.PNG "")
@@ -65,6 +71,12 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/4.UserUpdate.PNG "")
 
 **3. User Group Module:**
+
+**Class diagram:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/UserGroup.JPG "")
+
+**Screenshots:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/6.UserGroupList.PNG "")
 
@@ -74,6 +86,12 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 
 **4. Reasons Module:**
 
+**Class diagram:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/ReasonModel.JPG "")
+
+**Screenshots:**
+
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/23.ReasonList.PNG "")
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/24.NewReason.PNG "")
@@ -81,6 +99,12 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/25.UpdateReason.PNG "")
 
 **5. Area Module:**
+
+**Class diagram:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/AreaModel.JPG "")
+
+**Screenshots:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/17.AreaList.PNG "")
 
@@ -90,6 +114,12 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 
 **6. Line Module:**
 
+**Class diagram:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/LineModel.JPG "")
+
+**Screenshots:**
+
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/20.LineList.PNG "")
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/21.NewLine.PNG "")
@@ -97,6 +127,12 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/22.LineUpdate.PNG "")
 
 **7. Machine Module:**
+
+**Class diagram:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/MachineModel.JPG "")
+
+**Screenshots:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/9.MachineList.PNG "")
 
@@ -109,6 +145,12 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/13.MachineQRPrint.PNG "")
 
 **8. Machine Group Module:**
+
+**Class diagram:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/MachineGroupModel.JPG "")
+
+**Screenshots:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/14.MachineGroupList.PNG "")
 

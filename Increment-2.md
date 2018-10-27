@@ -34,137 +34,125 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 
 ## Modules Delivered:
 
-1. Login.
+1. Document.
 
-2. User. 
+2. Part. 
 
-3. User Group. 
+3. Step group. 
 
-4. Reasons. 
+4. Template. 
 
-5. Area. 
+5. Settings. 
 
-6. Line. 
+6. Import. 
 
-7. Machine. 
-
-8. Machine Group.
+7. Mobile Login. 
 
 ## Screenshots :
 
-**1. Login Module:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.Login.PNG "")
-
-**2. User Module:**
+**1. Document Module:**
 
 **Class diagram:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/UserModel.JPG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/document-uml.PNG "")
+
+**Wireframe:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Document-wireframe.jpeg "")
 
 **Screenshots:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/3.UserList.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/document.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/5.NewUser.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/4.UserUpdate.PNG "")
-
-**3. User Group Module:**
+**2. Part Module:**
 
 **Class diagram:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/UserGroup.JPG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/part-uml.PNG "")
+
+**Wireframe:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Part-wireframe.jpeg "")
 
 **Screenshots:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/6.UserGroupList.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/part.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/7.NewUserGroup.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/part2.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/8.UpdateUserGroup.PNG "")
-
-**4. Reasons Module:**
+**3. Step group Module:**
 
 **Class diagram:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/ReasonModel.JPG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/step-uml.PNG "")
+
+**Wireframe:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Stepgroup-1-wireframe.jpeg "")
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Stepgroup-2-wireframe.jpeg "")
 
 **Screenshots:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/23.ReasonList.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/stepgroup.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/24.NewReason.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/step.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/25.UpdateReason.PNG "")
-
-**5. Area Module:**
+**4. Template Module:**
 
 **Class diagram:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/AreaModel.JPG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Template-UML.PNG "")
+
+**Wireframe:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Template-wireframe.jpeg "")
 
 **Screenshots:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/17.AreaList.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/template.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/18.NewArea.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/19.UpdateArea.PNG "")
-
-**6. Line Module:**
+**5. Settings Module:**
 
 **Class diagram:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/LineModel.JPG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/setting-uml.PNG "")
+
+**Wireframe:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Settings-wireframe.jpeg "")
 
 **Screenshots:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/20.LineList.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/settings.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/21.NewLine.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/22.LineUpdate.PNG "")
-
-**7. Machine Module:**
+**6. Import-Module:**
 
 **Class diagram:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/MachineModel.JPG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/import-uml.PNG "")
+
+**Wireframe:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Import-wireframe.jpeg "")
 
 **Screenshots:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/9.MachineList.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Import.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/10.NewMachine.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/11.UpdateMachine.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/12.MachineQR.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/13.MachineQRPrint.PNG "")
-
-**8. Machine Group Module:**
-
-**Class diagram:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Design/MachineGroupModel.JPG "")
+**7. Mobile Login Module:**
 
 **Screenshots:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/14.MachineGroupList.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/15.MachineGroupNew.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/16.MachineGroupUpdate.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Login.PNG "")
 
 ## Zenhub :
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.M_1-Zenhub.PNG "")
+![alt text](https://raw.githubusercontent.com/chkrish9/CS5551_Team_4_Project/master/Documentation/M_2/Zenhub.PNG "")
 
 ## Burndown chart : 
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.M_1-Brundown-chart.png "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Brundown.png "")
 
 ## Contribution :
 
@@ -172,58 +160,50 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 
 **Modules Worked:**
 
-1. Initial web set up. (Zenhub Issue No: #1)
+1. Steps page. (Zenhub Issue No: #11)
 
-2. Machine. (Zenhub Issue No: #5)
+2. Import. (Zenhub Issue No: #12)
 
-3. Machine Group. (Zenhub Issue No: #9)
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/1.M_1-Murali.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Murali.PNG "")
 
 ### 2. Kavin Kumar Arumugam
 
 **Modules Worked:**
 
-1. User Group. (Zenhub Issue No: #3)
+1. Document. (Zenhub Issue No: #14)
 
-2. Area. (Zenhub Issue No: #7) 
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/3.M_1-Kavin.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Kavin.PNG "")
 
 ### 3. Rupesh Sai Ram Doddala
 
 **Modules Worked:**
 
-1. User. (Zenhub Issue No: #2)
+1. Template. (Zenhub Issue No: #13) 
 
-2. Line. (Zenhub Issue No: #8) 
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/2.M_1-Rupesh.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Rupesh.PNG "")
 
 ### 4. Rahul Reddy Yerva
 
 **Modules Worked:**
 
-1. Login. (Zenhub Issue No: #4)
+1. Settings. (Zenhub Issue No: #15)
 
-2. Reasons. (Zenhub Issue No: #6) 
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/4.M_1-Rahul.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Rahul.PNG "")
 
 ### 5. Tejaswi Ayyadapu (Started from 09/26/18)
 
 **Modules Worked:**
 
-1. Initial set up for mobile. (Zenhub Issue No: #22)
+1. Parts. (Zenhub Issue No: #10)
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_1/5.M_1-Tejaswi.PNG "")
+2. Mobile Login. (Zenhub Issue No: #29)
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Teja.PNG "")
 
 ### References:
 
-https://www.npmjs.com/package/ngx-qrcode2
+https://www.npmjs.com/package/ng2-file-upload
 
-https://getbootstrap.com/docs/3.3/components/
+https://www.npmjs.com/package/xlsx
 
-https://angular.io/docs
-
-https://www.youtube.com/watch?v=DQ9pZ2NKXRo&index=2&list=PLillGF-RfqbZMNtaOXJQiDebNXjVapWPZ
+https://www.npmjs.com/package/multer

@@ -32,6 +32,10 @@
 
 https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 
+## Wiki URL:
+
+https://github.com/chkrish9/CS5551_Team_4_Project/wiki/Increment-2
+
 ## Modules Delivered:
 
 1. Document.

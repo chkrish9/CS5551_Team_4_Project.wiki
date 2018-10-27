@@ -88,6 +88,8 @@ https://github.com/chkrish9/CS5551_Team_4_Project/wiki/Increment-2
 
 **Class diagram:**
 
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/stepGroup-Uml.PNG "")
+
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/step-uml.PNG "")
 
 **Wireframe:**

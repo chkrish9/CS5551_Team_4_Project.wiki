@@ -196,7 +196,7 @@ https://github.com/chkrish9/CS5551_Team_4_Project/wiki/Increment-2
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Rahul.PNG "")
 
-### 5. Tejaswi Ayyadapu (Started from 09/26/18)
+### 5. Tejaswi Ayyadapu
 
 **Modules Worked:**
 

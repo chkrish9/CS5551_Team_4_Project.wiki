@@ -34,131 +34,53 @@ https://github.com/chkrish9/CS5551_Team_4_Project/tree/master/Code
 
 ## Wiki URL:
 
-https://github.com/chkrish9/CS5551_Team_4_Project/wiki/Increment-2
+https://github.com/chkrish9/CS5551_Team_4_Project/wiki/Increment-3
+
+## Documentation : 
+
+https://docs.google.com/document/d/18bfOzTNSas8el3WDWeXvuUvBnOfxrkweJSX2ZOgsWjw/edit?usp=sharing
 
 ## Modules Delivered:
 
-1. Document.
+1. Regular Maintenance.
 
-2. Part. 
+2. Forgot password.
 
-3. Step group. 
+3. Alerts.
 
-4. Template. 
+4. Ticket.
 
-5. Settings. 
-
-6. Import. 
-
-7. Mobile Login. 
+5. Steps. 
 
 ## Screenshots :
 
-**1. Document Module:**
+**1. Regular Maintenance:**
 
-**Class diagram:**
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/1.screen_Regular_Maintenance.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/document-uml.PNG "")
+**2. Forgot password:**
 
-**Wireframe:**
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/2.ForgotPassword.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Document-wireframe.jpeg "")
+**3. Alerts:**
 
-**Screenshots:**
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/3.Home.PNG "")
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/document.PNG "")
+**4. Ticket:**
 
-**2. Part Module:**
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/4.Create-Ticket.PNG "")
 
-**Class diagram:**
+**5. Steps:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/part-uml.PNG "")
-
-**Wireframe:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Part-wireframe.jpeg "")
-
-**Screenshots:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/part.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/part2.PNG "")
-
-**3. Step group Module:**
-
-**Class diagram:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/stepGroup-Uml.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/step-uml.PNG "")
-
-**Wireframe:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Stepgroup-1-wireframe.jpeg "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Stepgroup-2-wireframe.jpeg "")
-
-**Screenshots:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/stepgroup.PNG "")
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/step.PNG "")
-
-**4. Template Module:**
-
-**Class diagram:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Template-UML.PNG "")
-
-**Wireframe:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Template-wireframe.jpeg "")
-
-**Screenshots:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/template.PNG "")
-
-**5. Settings Module:**
-
-**Class diagram:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/setting-uml.PNG "")
-
-**Wireframe:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Settings-wireframe.jpeg "")
-
-**Screenshots:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/settings.PNG "")
-
-**6. Import-Module:**
-
-**Class diagram:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/import-uml.PNG "")
-
-**Wireframe:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Import-wireframe.jpeg "")
-
-**Screenshots:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Import.PNG "")
-
-**7. Mobile Login Module:**
-
-**Screenshots:**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Login.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/5.Steps.PNG "")
 
 ## Zenhub :
 
-![alt text](https://raw.githubusercontent.com/chkrish9/CS5551_Team_4_Project/master/Documentation/M_2/Zenhub.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/Milestone.PNG "")
 
 ## Burndown chart : 
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Brundown.png "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/1.BurdownChart.PNG "")
 
 ## Contribution :
 
@@ -166,50 +88,44 @@ https://github.com/chkrish9/CS5551_Team_4_Project/wiki/Increment-2
 
 **Modules Worked:**
 
-1. Steps page. (Zenhub Issue No: #11)
+1.  Mobile Pages - Steps. (Zenhub Issue No: #18)
 
-2. Import. (Zenhub Issue No: #12)
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Murali.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/1.Murali.PNG "")
 
 ### 2. Kavin Kumar Arumugam
 
 **Modules Worked:**
 
-1. Document. (Zenhub Issue No: #14)
+1. Regular maintenance. (Zenhub Issue No: #17)
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Kavin.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/2.Kavin.PNG "")
 
 ### 3. Rupesh Sai Ram Doddala
 
 **Modules Worked:**
 
-1. Template. (Zenhub Issue No: #13) 
+1. Mobile Pages - Create Ticket. (Zenhub Issue No: #18) 
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Rupesh.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/3.Rupesh.PNG "")
 
 ### 4. Rahul Reddy Yerva
 
 **Modules Worked:**
 
-1. Settings. (Zenhub Issue No: #15)
+1. Forgot Password. (Zenhub Issue No: #16)
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Rahul.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/4.Rahul.PNG "")
 
 ### 5. Tejaswi Ayyadapu
 
 **Modules Worked:**
 
-1. Parts. (Zenhub Issue No: #10)
+1. Mobile Pages - Alerts. (Zenhub Issue No: #18)
 
-2. Mobile Login. (Zenhub Issue No: #29)
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_2/Teja.PNG "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4_Project/blob/master/Documentation/M_3/5.Tejswi.PNG "")
 
 ### References:
 
-https://www.npmjs.com/package/ng2-file-upload
+https://socket.io/
 
-https://www.npmjs.com/package/xlsx
-
-https://www.npmjs.com/package/multer
+https://www.npmjs.com
